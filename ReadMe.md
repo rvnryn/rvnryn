@@ -1,5 +1,15 @@
 
-  <h1>ARVIN URAYAN</h1>
+  <div align="center">
+
+<h1>⚡ ARVIN URAYAN</h1>
+
+<p>
+  <b>Full-Stack Developer</b> &nbsp;•&nbsp; <b>Cybersecurity Enthusiast</b>
+</p>
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&height=2&section=header" width="80%"/>
+
+</div>
   <h3>Salesforce OJT @ Accenture | Full Stack Developer | Cybersecurity Learner</h3>
 
   <img src="https://readme-typing-svg.herokuapp.com?color=00F7FF&center=true&vCenter=true&lines=Full+Stack+Development;Backend+Systems;Clean+Code+Advocate;Future+Software+Engineer" />
