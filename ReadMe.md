@@ -89,7 +89,7 @@ Public Trailhead profile highlighting Salesforce badges, superbadges, and contin
 ## 🏆 Certifications
 
 - [![Java](https://img.shields.io/badge/Certificate-Java-blue?style=for-the-badge)](https://drive.google.com/file/d/13oYP-y4aVKE3fnmmQjDdqBH-URXZ5sKT/view?usp=sharing)
-- [![Diploma in Cybersecurity](https://img.shields.io/badge/Certificate-Cybersecurity-blue-0078D7?style=for-the-badge&logo=cybersecurity&logoColor=white)](https://drive.google.com/file/d/1syohFMVJzNKmxAbOaHiRY-7bqhTEIfga/view?usp=drive_link)
+- [![Diploma in Cybersecurity](https://img.shields.io/badge/Cybersecurity-000000?style=for-the-badge&logo=shieldsdotio&logoColor=white)](https://drive.google.com/file/d/1syohFMVJzNKmxAbOaHiRY-7bqhTEIfga/view?usp=drive_link)
 - [![SysAdmin](https://img.shields.io/badge/Certificate-Systems%20Administration-orange?style=for-the-badge)](https://drive.google.com/file/d/1KdFwyfqZyKHnqfYGz8PJhyRDCopNbPzy/view?usp=sharing)
 - [![SAP](https://img.shields.io/badge/Certificate-SAP-red?style=for-the-badge)](https://drive.google.com/file/d/1iFDtD3j6uIgBbL4T5nvee9lSwZaHHMUw/view?usp=sharing)
 
