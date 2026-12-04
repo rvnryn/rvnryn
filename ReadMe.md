@@ -9,7 +9,11 @@
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&height=2&section=header" width="80%"/>
 
-[![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=1000&width=435&lines=Full-Stack+Developer;Cybersecurity+Enthusiast;Always+Learning+New+Technologies)](https://git.io/typing-svg)
+<p align="center">
+  <a href="https://git.io/typing-svg">
+    <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=1000&width=600&center=true&vCenter=true&lines=Full-Stack+Developer;Cybersecurity+Enthusiast;Always+Learning+New+Technologies" />
+  </a>
+</p>
 </div>
 </div>
 
