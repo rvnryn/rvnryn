@@ -89,7 +89,7 @@ Public Trailhead profile highlighting Salesforce badges, superbadges, and contin
 ## 🏆 Certifications
 
 - [![Java](https://img.shields.io/badge/Certificate-Java-blue?style=for-the-badge)](https://drive.google.com/file/d/13oYP-y4aVKE3fnmmQjDdqBH-URXZ5sKT/view?usp=sharing)
-- [![Cybersecurity](https://img.shields.io/badge/Certificate-Cybersecurity%20Fundamentals-green?style=for-the-badge)](https://drive.google.com/file/d/1ObnBac8JX3LXgA0wgZ16g7JEIUj3V8Qx/view?usp=sharing)
+- [![Cybersecurity](https://drive.google.com/file/d/1syohFMVJzNKmxAbOaHiRY-7bqhTEIfga/view?usp=drive_link)
 - [![SysAdmin](https://img.shields.io/badge/Certificate-Systems%20Administration-orange?style=for-the-badge)](https://drive.google.com/file/d/1KdFwyfqZyKHnqfYGz8PJhyRDCopNbPzy/view?usp=sharing)
 - [![SAP](https://img.shields.io/badge/Certificate-SAP-red?style=for-the-badge)](https://drive.google.com/file/d/1iFDtD3j6uIgBbL4T5nvee9lSwZaHHMUw/view?usp=sharing)
 
@@ -98,7 +98,7 @@ Public Trailhead profile highlighting Salesforce badges, superbadges, and contin
 ## 📄 Resume
 
 <div align="center">
-  <a href="https://drive.google.com/uc?export=view&id=1Z1OcZ3oOukK3Y11BMwQXgNcwHeg7_JAk" target="_blank">
+  <a href="https://drive.google.com/file/d/1BNy1eTavxhVG7RaaUx0HlQJ07Hps_3Sd/view?usp=drive_link" target="_blank">
     <img src="https://img.shields.io/badge/Download_Resume-0D1117?style=for-the-badge&logo=readthedocs&logoColor=00F7FF"/> </a>
   </a>
 </div>
