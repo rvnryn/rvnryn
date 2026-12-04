@@ -1,7 +1,7 @@
 
   <div align="center">
 
-<h1>⚡ ARVIN URAYAN</h1>
+<h1>💻 ARVIN URAYAN</h1>
 
 <p>
   <b>Full-Stack Developer</b> &nbsp;•&nbsp; <b>Cybersecurity Enthusiast</b>
