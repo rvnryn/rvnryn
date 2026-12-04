@@ -1,6 +1,6 @@
-<div align="center">
+<img width="128" height="128" alt="image" src="https://github.com/user-attachments/assets/18f399e3-a7e6-481a-84b6-0efcade62e37" /><img width="128" height="128" alt="image" src="https://github.com/user-attachments/assets/4b929705-b170-4521-b561-113eb2c18811" /><div align="center">
   <h1>ARVIN URAYAN</h1>
-  <h3>Salesforce OJT @ Accenture | Full Stack & Backend Developer | Cybersecurity Learner</h3>
+  <h3>Salesforce OJT @ Accenture | Full Stack Developer | Cybersecurity Learner</h3>
 
   <img src="https://readme-typing-svg.herokuapp.com?color=00F7FF&center=true&vCenter=true&lines=Full+Stack+Development;Backend+Systems;Clean+Code+Advocate;Future+Software+Engineer" />
 </div>
@@ -9,7 +9,7 @@
 
 ## 👨‍💻 Professional Summary
 
-Motivated IT student focused on **Full Stack Development** with strong interest in backend systems, scalable architecture, and clean code practices.
+Motivated IT Graduate focused on **Full Stack Development and Cybersecurity** with strong interest in backend systems, scalable architecture, and clean code practices.
 
 I build practical, real-world applications while continuously improving my technical foundation in modern web technologies.
 
@@ -19,12 +19,14 @@ Currently:
 - 🚀 Expanding skills in Full Stack & Backend Development  
 
 Career Direction:
-- 🔐 Aspiring Cybersecurity Specialist (long-term goal)  
+- 🔐 Aspiring Cybersecurity Specialist (long-term goal)
+- 💻 Full-Stack Developer
 - ☁️ Salesforce & Cloud Security Focus  
 - 🛡️ Interested in Application & Backend Security  
 
 Open to:
-- Graduate / Entry-Level Software Engineering Roles  
+- Entry-Level Software Engineering Roles
+- Entry-Level Cybersecurity Roles  
 - Salesforce Developer Positions  
 - Security-Focused Development Opportunities  
 
@@ -46,7 +48,8 @@ Open to:
 - Next.js  
 
 ### ⚙️ Backend & Database
-- FastAPI  
+- FastAPI
+- SpringBoot
 - PostgreSQL  
 - REST API Development  
 
