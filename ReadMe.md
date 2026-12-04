@@ -1,4 +1,4 @@
-<img width="128" height="128" alt="image" src="https://github.com/user-attachments/assets/18f399e3-a7e6-481a-84b6-0efcade62e37" /><img width="128" height="128" alt="image" src="https://github.com/user-attachments/assets/4b929705-b170-4521-b561-113eb2c18811" /><div align="center">
+
   <h1>ARVIN URAYAN</h1>
   <h3>Salesforce OJT @ Accenture | Full Stack Developer | Cybersecurity Learner</h3>
 
