@@ -9,8 +9,10 @@
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&height=2&section=header" width="80%"/>
 
-</div>
-  <img src="https://readme-typing-svg.herokuapp.com?color=00F7FF&center=true&vCenter=true&lines=Full+Stack+Development;Backend+Systems;Clean+Code+Advocate;Future+Software+Engineer" />
+<div align="center">
+
+[![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=1000&width=435&lines=Full-Stack+Developer;Cybersecurity+Enthusiast;Always+Learning+New+Technologies)](https://git.io/typing-svg)
+
 </div>
 
 ---
